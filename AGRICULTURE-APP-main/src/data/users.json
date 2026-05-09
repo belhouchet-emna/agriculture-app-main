@@ -1,0 +1,14 @@
+[
+    {
+      "email": "amna.issat@gmail.com",
+      "motdepass": "admin123",
+      "name": "Administrator",
+      "role": "admin"
+    },
+    {
+      "email": "amna.user@gmail.com",
+      "motdepass": "user123",
+      "name": "Regular User",
+      "role": "user"
+    }
+  ]

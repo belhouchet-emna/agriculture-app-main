@@ -1,0 +1,36 @@
+.footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #121212;
+    color: white;
+    padding: 1rem 2rem;
+    position: relative;
+    width: 100%;
+    box-shadow: 0 -4px 12px rgba(0, 0, 0, 0.3);
+    flex-wrap: wrap;
+  }
+  
+  .footer-logo {
+    height: 40px;
+    width: auto;
+  }
+  
+  .footer-left,
+  .footer-right {
+    display: flex;
+    align-items: center;
+  }
+  
+  .footer-right p {
+    margin: 0;
+    font-size: 0.9rem;
+    color: #ccc;
+  }
+  .footer-center {
+    flex: 2;
+    text-align: center;
+    font-size: 0.95rem;
+    color: #ccc;
+  }
+  

@@ -1,0 +1,34 @@
+[debug] [2025-05-29T20:24:13.459Z] ----------------------------------------------------------------------
+[debug] [2025-05-29T20:24:13.462Z] Command:       C:\Program Files\nodejs\node.exe C:\Users\emnab\AppData\Roaming\npm\node_modules\firebase-tools\lib\bin\firebase.js deploy --only hosting
+[debug] [2025-05-29T20:24:13.462Z] CLI Version:   14.4.0
+[debug] [2025-05-29T20:24:13.463Z] Platform:      win32
+[debug] [2025-05-29T20:24:13.463Z] Node Version:  v22.14.0
+[debug] [2025-05-29T20:24:13.463Z] Time:          Thu May 29 2025 22:24:13 GMT+0200 (Central European Summer Time)
+[debug] [2025-05-29T20:24:13.463Z] ----------------------------------------------------------------------
+[debug] 
+[debug] [2025-05-29T20:24:13.687Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2025-05-29T20:24:13.688Z] > authorizing via signed-in user (projetesp626@gmail.com)
+[debug] [2025-05-29T20:24:13.688Z] [iam] checking project agriculture-dashboard-isaat for permissions ["firebase.projects.get","firebasehosting.sites.update"]
+[debug] [2025-05-29T20:24:13.689Z] Checked if tokens are valid: true, expires at: 1748553830593
+[debug] [2025-05-29T20:24:13.690Z] Checked if tokens are valid: true, expires at: 1748553830593
+[debug] [2025-05-29T20:24:13.691Z] >>> [apiv2][query] POST https://cloudresourcemanager.googleapis.com/v1/projects/agriculture-dashboard-isaat:testIamPermissions [none]
+[debug] [2025-05-29T20:24:13.691Z] >>> [apiv2][(partial)header] POST https://cloudresourcemanager.googleapis.com/v1/projects/agriculture-dashboard-isaat:testIamPermissions x-goog-quota-user=projects/agriculture-dashboard-isaat
+[debug] [2025-05-29T20:24:13.691Z] >>> [apiv2][body] POST https://cloudresourcemanager.googleapis.com/v1/projects/agriculture-dashboard-isaat:testIamPermissions {"permissions":["firebase.projects.get","firebasehosting.sites.update"]}
+[debug] [2025-05-29T20:24:14.800Z] <<< [apiv2][status] POST https://cloudresourcemanager.googleapis.com/v1/projects/agriculture-dashboard-isaat:testIamPermissions 200
+[debug] [2025-05-29T20:24:14.800Z] <<< [apiv2][body] POST https://cloudresourcemanager.googleapis.com/v1/projects/agriculture-dashboard-isaat:testIamPermissions {}
+[debug] [2025-05-29T20:24:14.801Z] [iam] error while checking permissions, command may fail: Authorization failed. This account is missing the following required permissions on project agriculture-dashboard-isaat:
+
+  firebase.projects.get
+  firebasehosting.sites.update
+[debug] [2025-05-29T20:24:14.801Z] Checked if tokens are valid: true, expires at: 1748553830593
+[debug] [2025-05-29T20:24:14.801Z] Checked if tokens are valid: true, expires at: 1748553830593
+[debug] [2025-05-29T20:24:14.801Z] >>> [apiv2][query] GET https://firebase.googleapis.com/v1beta1/projects/agriculture-dashboard-isaat [none]
+[debug] [2025-05-29T20:24:15.362Z] <<< [apiv2][status] GET https://firebase.googleapis.com/v1beta1/projects/agriculture-dashboard-isaat 403
+[debug] [2025-05-29T20:24:15.362Z] <<< [apiv2][body] GET https://firebase.googleapis.com/v1beta1/projects/agriculture-dashboard-isaat {"error":{"code":403,"message":"The caller does not have permission","status":"PERMISSION_DENIED"}}
+[debug] [2025-05-29T20:24:15.362Z] Request to https://firebase.googleapis.com/v1beta1/projects/agriculture-dashboard-isaat had HTTP Error: 403, The caller does not have permission
+[debug] [2025-05-29T20:24:15.363Z] FirebaseError: Request to https://firebase.googleapis.com/v1beta1/projects/agriculture-dashboard-isaat had HTTP Error: 403, The caller does not have permission
+    at responseToError (C:\Users\emnab\AppData\Roaming\npm\node_modules\firebase-tools\lib\responseToError.js:52:12)
+    at RetryOperation._fn (C:\Users\emnab\AppData\Roaming\npm\node_modules\firebase-tools\lib\apiv2.js:312:77)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+[error] 
+[error] Error: Failed to get Firebase project agriculture-dashboard-isaat. Please make sure the project exists and your account has permission to access it.

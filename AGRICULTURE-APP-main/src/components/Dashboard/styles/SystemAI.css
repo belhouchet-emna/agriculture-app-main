@@ -1,0 +1,85 @@
+/* SystemAI.css */
+.dashboard-container {
+    min-height: 100vh;
+    background: url('../../../../public/img5.jpg') no-repeat center center fixed;
+    background-size: cover;
+    padding: 3rem 2rem;
+    color: #0f0f0f;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    position: relative;
+  }
+  
+  .dashboard-container::before {
+    content: '';
+    position: absolute;
+    top: 0; left: 0;
+    width: 100%; height: 100%;
+    background: rgba(0, 0, 0, 0.4);
+    backdrop-filter: blur(3px);
+    z-index: -1;
+  }
+  
+  .ai-status {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 2rem;
+    margin-top: 2rem;
+    max-width: 1200px;
+    width: 100%;
+    justify-content: center;
+  }
+  
+  .status-card {
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(10px);
+    border-radius: 16px;
+    padding: 1.5rem;
+    flex: 1 1 300px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+    transition: transform 0.3s;
+  }
+  
+  .status-card:hover {
+    transform: translateY(-5px);
+  }
+  
+  .status-indicator {
+    font-size: 1.2rem;
+    font-weight: bold;
+    margin: 1rem 0;
+  }
+  
+  .status-indicator.good {
+    color: #4CAF50;
+  }
+  
+  .status-indicator.warning {
+    color: #FF5722;
+  }
+  
+  .indicators-grid {
+    display: grid;
+    gap: 1rem;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  }
+  
+  .indicator {
+    padding: 0.5rem 1rem;
+    border-radius: 10px;
+    background: rgba(255, 255, 255, 0.15);
+    backdrop-filter: blur(5px);
+    font-weight: bold;
+    text-align: center;
+    transition: background 0.3s ease;
+  }
+  
+  .indicator.on {
+    background-color: rgba(76, 175, 80, 0.6);
+  }
+  
+  .indicator.off {
+    background-color: rgba(244, 67, 54, 0.6);
+  }
+  

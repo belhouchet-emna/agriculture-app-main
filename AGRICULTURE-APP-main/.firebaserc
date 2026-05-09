@@ -1,0 +1,9 @@
+{
+  "projects": {
+    "default": "agriculture-dashboard-isaat",
+    "y": "esp32-b3f3d",
+    "yes": "esp32-b3f3d"
+  },
+  "targets": {},
+  "etags": {}
+}
